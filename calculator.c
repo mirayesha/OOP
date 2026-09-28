@@ -1,16 +1,18 @@
 #include <stdio.h>
 
-int main() {
+int main(void) 
+{
     double num1, num2;
     char operator;
 
     printf("Enter an operator (+, -, *, /): ");
-    scanf(" %c", &operator); // Space before %c to consume any leftover newline
+    scanf(" %c", &operator); 
 
     printf("Enter two numbers: ");
     scanf("%lf %lf", &num1, &num2);
 
-    switch (operator) {
+    switch (operator)
+    {
         case '+':
             printf("Result: %.2lf\n", num1 + num2);
             break;
